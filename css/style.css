@@ -338,7 +338,7 @@ code {
 
 .smallcleardivider {
 	border: none;
-	height: 10px;
+	height: 17px;
 	background-color: #00000000;
 	margin: 0px 120px;
 }
@@ -560,7 +560,7 @@ code {
 
 	.smallcleardivider {
 		border: none;
-		height: 2px;
+		height: 15px;
 		background-color: #00000000;
 		margin: 0px 120px;
 	}
@@ -758,7 +758,7 @@ code {
 
 	.smallcleardivider {
 		border: none;
-		height: 0px;
+		height: 15px;
 		background-color: #00000000;
 		margin: -2px 120px;
 	}
@@ -956,7 +956,7 @@ code {
 
 	.smallcleardivider {
 		border: none;
-		height: 0px;
+		height: 15px;
 		background-color: #00000000;
 		margin: -2px 120px;
 	}
