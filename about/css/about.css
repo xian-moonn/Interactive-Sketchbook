@@ -59,6 +59,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
 		width: 50%;
 		border-radius: 10px;
 	}
+
 	#aboutme {
 		width: 50%;
 		color: #e0e0e0;
@@ -86,6 +87,7 @@ go ahead and play with these, can you get the colors to change? What do you noti
 		width: 50%;
 		border-radius: 10px;
 	}
+
 	#aboutme {
 		width: 50%;
 		color: #e0e0e0;
@@ -113,8 +115,36 @@ go ahead and play with these, can you get the colors to change? What do you noti
 		width: 50%;
 		border-radius: 10px;
 	}
+
 	#aboutme {
 		width: 50%;
+		color: #e0e0e0;
+		font-size: 8.5px;
+		text-align: left;
+		margin: 0px 0px;
+		padding: 0px 0px;
+		line-height: 30px;
+	}
+}
+
+@media screen and (max-width: 670px) {
+	#aboutOne {
+		display: flex;
+		flex-direction: column;
+		flex-wrap: nowrap;
+		justify-content: center;
+		align-items: center;
+		margin: 20px 0px;
+	}
+
+	#aboutvid {
+		height: 200px;
+		width: 70%;
+		border-radius: 10px;
+	}
+
+	#aboutme {
+		width: 80%;
 		color: #e0e0e0;
 		font-size: 8.5px;
 		text-align: left;
