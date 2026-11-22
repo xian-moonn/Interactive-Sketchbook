@@ -1,7 +1,188 @@
 /* 
-  -------------------------------------
- |    ˚₊‧꒰ა  980PX MIN-WIDTH  ໒꒱ ‧₊˚    |
-  -------------------------------------
+ 	 -------------------------------
+ 	|    ˚₊‧꒰ა  NOTES NAV  ໒꒱ ‧₊˚    |
+ 	 -------------------------------
+	*/
+
+.notesnav {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	gap: 50px;
+}
+
+.notesnav a {
+	color: #ffffff;
+	width: 200px;
+	margin: 5px 10px 0px;
+	padding: 3px 20px;
+	text-decoration: none;
+	font-size: 18px;
+	border: 2.5px solid #ffffff00;
+	border-radius: 8px;
+	letter-spacing: 0.7px;
+
+	transition: transform 0.75s ease;
+}
+
+.notesnav a:hover {
+	color: #a5c0ed;
+	border: 1.5px solid #a5c0ed;
+	transform: scale(0.95);
+}
+
+/* 
+ 	 ----------------------------------
+ 	|    ˚₊‧꒰ა  NOTES IMAGES  ໒꒱ ‧₊˚    |
+ 	 ----------------------------------
+	*/
+
+.notesimg {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: center;
+	align-items: center;
+	margin: 40px 70px;
+}
+
+.notesimg img {
+	display: flex;
+	scale: 100%;
+	margin: 0px 0px;
+	padding: 15px;
+	border-radius: 15px;
+	border: 5px solid black;
+	background-color: #141414;
+	box-shadow: 0 6px 20px 0 #aeaeae;
+	max-height: 300px;
+	max-width: 300px;
+}
+
+.notesimgColumn {
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+	flex-wrap: nowrap;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	margin: 0px 0px;
+}
+
+.notesimgColumn img {
+	display: flex;
+	scale: 100%;
+	margin: 0px 0px;
+	padding: 15px;
+	border-radius: 15px;
+	border: 5px solid black;
+	background-color: #141414;
+	box-shadow: 0 6px 20px 0 #aeaeae;
+	max-height: 300px;
+	max-width: 300px;
+}
+
+.notesimgRow {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	margin: 0px 0px;
+	gap: 60px;
+}
+
+.notesimgRow img {
+	display: flex;
+	scale: 100%;
+	margin: 0px 0px;
+	padding: 15px;
+	border-radius: 15px;
+	border: 5px solid black;
+	background-color: #141414;
+	box-shadow: 0 6px 20px 0 #aeaeae;
+	max-height: 300px;
+	max-width: 300px;
+}
+
+#notesOne {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	margin: 0px 0px;
+	gap: 60px;
+}
+
+#notesOne img {
+	display: flex;
+	scale: 100%;
+	margin: 0px 0px;
+	padding: 15px;
+	border-radius: 15px;
+	border: 5px solid black;
+	background-color: #000000;
+	box-shadow: 0 6px 20px 0 #aeaeae;
+	max-height: 300px;
+	max-width: 300px;
+}
+
+.notesp {
+	text-align: center;
+	margin: 15px 0px 0px;
+}
+
+.rightarrow {
+	display: flex;
+	width: auto;
+	margin: 0px 0px;
+	text-align: center;
+	justify-content: center;
+	font-size: 50px;
+}
+
+.downarrow {
+	display: block;
+	margin: 0px 0px;
+	text-align: center;
+	justify-content: center;
+	align-items: center;
+	font-size: 50px;
+}
+
+.notesList {
+	background-color: #3d3d3d;
+	color: #ffffff;
+	font-size: 15px;
+	text-align: left;
+	margin: 0px 0px;
+	padding: 4px 8px;
+	line-height: 50px;
+	border-radius: 3px;
+}
+
+.notestitlehtwo {
+	color: #cccccc;
+	font-size: 24px;
+	margin: 0px 0px;
+	padding: 0px;
+	line-height: 50px;
+	text-align: center;
+}
+
+/* 
+  ----------------------------
+ |    ˚₊‧꒰ა  1680PX  ໒꒱ ‧₊˚    |
+  ----------------------------
 	┆　 ┆ 　 ┆ 　 ┆ 　 ┆
 	┆　 ┆  ࣪˖☆ ࣪⭑  ┆ ݁˖.☆ . ݁ ˖ 
    ☆⊹ ࣪ ┆ ˖ ࣪　⊹ ࣪ ★ ⋆.˚  ⊹ ࣪
@@ -11,7 +192,7 @@
 	　　. 
 */
 
-@media only screen and (min-width: 980px) {
+@media only screen and (max-width: 1680px) {
 	/* 
  	 -------------------------------
  	|    ˚₊‧꒰ა  NOTES NAV  ໒꒱ ‧₊˚    |
@@ -25,17 +206,18 @@
 		text-align: center;
 		justify-content: center;
 		align-items: center;
+		gap: 30px;
 	}
 
 	.notesnav a {
 		color: #ffffff;
-		width: 230px;
-		margin: 2px 10px;
+		width: 150px;
+		margin: 2px 10px 0px;
 		padding: 2px 10px;
 		text-decoration: none;
 		font-size: 13px;
 		border: 2.5px solid #ffffff00;
-		border-radius: 10px;
+		border-radius: 6px;
 		letter-spacing: 0.7px;
 
 		transition: transform 0.75s ease;
@@ -67,10 +249,10 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 10px;
+		border-radius: 12px;
 		border: 5px solid black;
 		background-color: #141414;
-		box-shadow: 0 6px 20px 0 #aeaeae;
+		box-shadow: 0 4px 15px 0 #aeaeae;
 		max-height: 200px;
 		max-width: 200px;
 	}
@@ -91,10 +273,10 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 10px;
+		border-radius: 12px;
 		border: 5px solid black;
 		background-color: #141414;
-		box-shadow: 0 6px 20px 0 #aeaeae;
+		box-shadow: 0 4px 15px 0 #aeaeae;
 		max-height: 200px;
 		max-width: 200px;
 	}
@@ -116,10 +298,10 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 10px;
+		border-radius: 12px;
 		border: 5px solid black;
 		background-color: #141414;
-		box-shadow: 0 6px 20px 0 #aeaeae;
+		box-shadow: 0 4px 15px 0 #aeaeae;
 		max-height: 200px;
 		max-width: 200px;
 	}
@@ -141,10 +323,10 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 10px;
+		border-radius: 12px;
 		border: 5px solid black;
 		background-color: #000000;
-		box-shadow: 0 6px 20px 0 #aeaeae;
+		box-shadow: 0 4px 15px 0 #aeaeae;
 		max-height: 200px;
 		max-width: 200px;
 	}
@@ -195,9 +377,9 @@
 }
 
 /* 
-  --------------------------------------
- |    ˚₊‧꒰ა  1440PX MIN-WIDTH  ໒꒱ ‧₊˚    |
-  --------------------------------------
+  -------------------------------------
+ |    ˚₊‧꒰ა  900PX MIN-WIDTH  ໒꒱ ‧₊˚    |
+  -------------------------------------
 	┆　 ┆ 　 ┆ 　 ┆ 　 ┆
 	┆　 ┆  ࣪˖☆ ࣪⭑  ┆ ݁˖.☆ . ݁ ˖ 
    ☆⊹ ࣪ ┆ ˖ ࣪　⊹ ࣪ ★ ⋆.˚  ⊹ ࣪
@@ -207,7 +389,7 @@
 	　　. 
 */
 
-@media only screen and (min-width: 1440px) {
+@media only screen and (max-width: 980px) {
 	/* 
  	 -------------------------------
  	|    ˚₊‧꒰ა  NOTES NAV  ໒꒱ ‧₊˚    |
@@ -221,17 +403,18 @@
 		text-align: center;
 		justify-content: center;
 		align-items: center;
+		gap: 10px;
 	}
 
 	.notesnav a {
 		color: #ffffff;
-		width: 230px;
-		margin: 5px 10px;
-		padding: 5px 30px;
+		width: 130px;
+		margin: 10px 10px 0px;
+		padding: 1px 5px;
 		text-decoration: none;
-		font-size: 18px;
+		font-size: 10.5px;
 		border: 2.5px solid #ffffff00;
-		border-radius: 10px;
+		border-radius: 5px;
 		letter-spacing: 0.7px;
 
 		transition: transform 0.75s ease;
@@ -255,7 +438,7 @@
 		flex-wrap: nowrap;
 		justify-content: center;
 		align-items: center;
-		margin: 40px 70px;
+		margin: 20px 70px;
 	}
 
 	.notesimg img {
@@ -263,12 +446,12 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 15px;
+		border-radius: 10px;
 		border: 5px solid black;
 		background-color: #141414;
-		box-shadow: 0 6px 20px 0 #aeaeae;
-		max-height: 300px;
-		max-width: 300px;
+		box-shadow: 0 2px 10px 0 #aeaeae;
+		max-height: 170px;
+		max-width: 170px;
 	}
 
 	.notesimgColumn {
@@ -287,12 +470,12 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 15px;
+		border-radius: 10px;
 		border: 5px solid black;
 		background-color: #141414;
-		box-shadow: 0 6px 20px 0 #aeaeae;
-		max-height: 300px;
-		max-width: 300px;
+		box-shadow: 0 2px 10px 0 #aeaeae;
+		max-height: 170px;
+		max-width: 170px;
 	}
 
 	.notesimgRow {
@@ -312,12 +495,12 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 15px;
+		border-radius: 10px;
 		border: 5px solid black;
 		background-color: #141414;
-		box-shadow: 0 6px 20px 0 #aeaeae;
-		max-height: 300px;
-		max-width: 300px;
+		box-shadow: 0 2px 10px 0 #aeaeae;
+		max-height: 170px;
+		max-width: 170px;
 	}
 
 	#notesOne {
@@ -337,12 +520,12 @@
 		scale: 100%;
 		margin: 0px 0px;
 		padding: 15px;
-		border-radius: 15px;
+		border-radius: 10px;
 		border: 5px solid black;
 		background-color: #000000;
-		box-shadow: 0 6px 20px 0 #aeaeae;
-		max-height: 300px;
-		max-width: 300px;
+		box-shadow: 0 2px 10px 0 #aeaeae;
+		max-height: 170px;
+		max-width: 170px;
 	}
 
 	.notesp {
@@ -352,11 +535,12 @@
 
 	.rightarrow {
 		display: flex;
-		width: auto;
+		width: 5px;
 		margin: 0px 0px;
 		text-align: center;
 		justify-content: center;
-		font-size: 50px;
+		font-size: 20px;
+		/* background-color: palegoldenrod; */
 	}
 
 	.downarrow {
@@ -365,25 +549,23 @@
 		text-align: center;
 		justify-content: center;
 		align-items: center;
-		font-size: 50px;
+		font-size: 20px;
 	}
 
 	.notesList {
 		background-color: #3d3d3d;
 		color: #ffffff;
-		font-size: 15px;
+		font-size: 10px;
 		text-align: left;
 		margin: 0px 0px;
-		padding: 4px 8px;
-		line-height: 50px;
+		padding: 0px 2px;
+		line-height: 30px;
 		border-radius: 3px;
 	}
 
-	/* edited to here */
-
 	.notestitlehtwo {
 		color: #cccccc;
-		font-size: 24px;
+		font-size: 14px;
 		margin: 0px 0px;
 		padding: 0px;
 		line-height: 50px;
