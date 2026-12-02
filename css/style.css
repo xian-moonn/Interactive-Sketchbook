@@ -596,7 +596,7 @@ code {
 
 /* 
   ---------------------------
- |    ˚₊‧꒰ა  900PX  ໒꒱ ‧₊˚    |
+ |    ˚₊‧꒰ა  980PX  ໒꒱ ‧₊˚    |
   ---------------------------
 	┆　 ┆ 　 ┆ 　 ┆ 　 ┆
 	┆　 ┆  ࣪˖☆ ࣪⭑  ┆ ݁˖.☆ . ݁ ˖ 
@@ -944,7 +944,7 @@ code {
 		border: none;
 		height: 2px;
 		background-color: #909090;
-		margin: 0px 70px;
+		margin: 0px 10%;
 	}
 
 	.cleardivider {
@@ -1049,5 +1049,12 @@ code {
 		color: #a5c0ed;
 		border: 2.5px solid #a5c0ed;
 		transform: scale(0.95);
+	}
+
+	.normaldivider {
+		border: none;
+		height: 2px;
+		background-color: #909090;
+		margin: 0px 7%;
 	}
 }

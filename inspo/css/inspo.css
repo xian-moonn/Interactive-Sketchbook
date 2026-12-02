@@ -62,3 +62,150 @@ article {
 	transform: scale(0.95);
 	text-decoration: underline;
 }
+
+/* 
+  ----------------------------
+ |    ˚₊‧꒰ა  1680PX  ໒꒱ ‧₊˚    |
+  ----------------------------
+	┆　 ┆ 　 ┆ 　 ┆ 　 ┆
+	┆　 ┆  ࣪˖☆ ࣪⭑  ┆ ݁˖.☆ . ݁ ˖ 
+   ☆⊹ ࣪ ┆ ˖ ࣪　⊹ ࣪ ★ ⋆.˚  ⊹ ࣪
+	࣪ ˖⋆˚★ ₊ ⊹　  ࣪˖ ࣪ ₊  ࣪ ˖　
+	. ݁　⊹ ࣪ ˖　　　 ࣪ ˖
+	　　.  ݁　　　  ݁
+	　　. 
+*/
+
+@media only screen and (max-width: 1680px) {
+	.inspoimg {
+		display: block;
+		width: 100%;
+		margin: 0px;
+		border-radius: 15px;
+	}
+
+	.inspop {
+		color: #e0e0e0;
+		font-size: 10px;
+		text-align: center;
+		margin: 0px 0px;
+		padding: 0px 0px;
+		line-height: 35px;
+	}
+
+	.inspoMiniTitles {
+		color: #cccccc;
+		font-size: 17px;
+		font-weight: 700;
+		margin: 0px 0px;
+		padding: 0px;
+		line-height: 35px;
+		text-align: center;
+		text-decoration: none;
+	}
+
+	.inspoMiniTitles a {
+		color: #cccccc;
+		font-size: 17px;
+		font-weight: 700;
+		margin: 0px 0px;
+		padding: 0px;
+		line-height: 35px;
+		text-align: center;
+		text-decoration: none;
+		transition: transform 0.75s ease;
+	}
+
+	.inspoMiniTitles a:hover {
+		color: #a5c0ed;
+		transform: scale(0.95);
+		text-decoration: underline;
+	}
+}
+
+/* 
+  ---------------------------
+ |    ˚₊‧꒰ა  900PX  ໒꒱ ‧₊˚    |
+  ---------------------------
+	┆　 ┆ 　 ┆ 　 ┆ 　 ┆
+	┆　 ┆  ࣪˖☆ ࣪⭑  ┆ ݁˖.☆ . ݁ ˖ 
+   ☆⊹ ࣪ ┆ ˖ ࣪　⊹ ࣪ ★ ⋆.˚  ⊹ ࣪
+	࣪ ˖⋆˚★ ₊ ⊹　  ࣪˖ ࣪ ₊  ࣪ ˖　
+	. ݁　⊹ ࣪ ˖　　　 ࣪ ˖
+	　　.  ݁　　　  ݁
+	　　. 
+*/
+
+@media only screen and (max-width: 980px) {
+	.inspoimg {
+		display: block;
+		width: 100%;
+		margin: 0px;
+		border-radius: 15px;
+	}
+
+	.inspop {
+		color: #e0e0e0;
+		font-size: 8.5px;
+		text-align: center;
+		margin: 0px 0px;
+		padding: 0px 0px;
+		line-height: 35px;
+	}
+
+	.inspoMiniTitles {
+		color: #cccccc;
+		font-size: 14px;
+		font-weight: 700;
+		margin: 0px 0px;
+		padding: 0px;
+		line-height: 35px;
+		text-align: center;
+		text-decoration: none;
+	}
+
+	.inspoMiniTitles a {
+		color: #cccccc;
+		font-size: 14px;
+		font-weight: 700;
+		margin: 0px 0px;
+		padding: 0px;
+		line-height: 35px;
+		text-align: center;
+		text-decoration: none;
+		transition: transform 0.75s ease;
+	}
+
+	.inspoMiniTitles a:hover {
+		color: #a5c0ed;
+		transform: scale(0.95);
+		text-decoration: underline;
+	}
+}
+
+@media screen and (max-width: 805px) {
+	.inspoimg {
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+		margin: 0px;
+		border-radius: 15px;
+	}
+
+	.inspothree {
+		display: flex;
+		flex-direction: column;
+		flex-wrap: nowrap;
+		align-items: center;
+		margin: 30px 0px;
+		gap: 20px;
+	}
+
+	article {
+		display: flex;
+		flex-direction: column;
+		flex-wrap: nowrap;
+		justify-content: center;
+		width: 70%;
+	}
+}
